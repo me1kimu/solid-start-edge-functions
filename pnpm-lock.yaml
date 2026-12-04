@@ -750,11 +750,6 @@ packages:
     resolution: {integrity: sha512-cjkyv4OtNCIeqhHrfS81QWXoCBPExR/J62oyEqepVw8WaQeSqpW2uhuLPh1m9eWhDuOo/jUXVTlifvesOWp/4A==}
     engines: {node: '>=0.4.0'}
 
-  acorn@8.11.2:
-    resolution: {integrity: sha512-nc0Axzp/0FILLEVsm4fNwLCwMttvhEI263QtVPQcbpfZZ3ts0hLsZGOpE6czNlid7CJ9MlyH8reXkpsf3YUY4w==}
-    engines: {node: '>=0.4.0'}
-    hasBin: true
-
   acorn@8.14.0:
     resolution: {integrity: sha512-cl669nCJTZBsL97OF4kUQm5g5hC2uihk0NxY3WENAC0TYdILVkAyHymAntgxGkl7K+t0cXIrH5siy5S4XkFycA==}
     engines: {node: '>=0.4.0'}
@@ -1549,8 +1544,8 @@ packages:
     peerDependencies:
       seroval: ^1.0
 
-  seroval@1.7.7:
-    resolution: {integrity: sha512-9OdYsqMLV5RSUNNtkgr6DT2bS/ncba6AqUJx8H7epNJNa0cKNWhQtF5GLRjkF/KuAdvAuRRitWrq86K/v1S/kg==}
+  seroval@1.8.5:
+    resolution: {integrity: sha512-irQd4C+TzC1r9C1I7+O8mPwCW3FJPDqqRBCz/XamXfDu4M2cheeonpVjZeOD9T0hi7WeQez6J3g0TB1eo5SJjA==}
     engines: {node: '>=20'}
 
   serve-handler@6.1.5:
@@ -1650,13 +1645,13 @@ packages:
   systemjs@6.14.2:
     resolution: {integrity: sha512-1TlOwvKWdXxAY9vba+huLu99zrQURDWA8pUTYsRIYDZYQbGyK+pyEP4h4dlySsqo7ozyJBmYD20F+iUHhAltEg==}
 
-  terser@4.8.1:
-    resolution: {integrity: sha512-4GnLC0x667eJG0ewJTa6z/yXrbLGv80D9Ru6HIpCQmO+Q4PfEtBFi0ObSckqwL6VyQv/7ENJieXHo2ANmdQwgw==}
+  terser@4.8.2:
+    resolution: {integrity: sha512-NkZpvrU8jdSI9KDqpiVyXT+pa2/SLDKnQ1/G2/2ukjT1sFfNvOAc8Nm0ftQUrvBs0miGLVIA9lW00f9Ld5IDFA==}
     engines: {node: '>=6.0.0'}
     hasBin: true
 
-  terser@5.26.0:
-    resolution: {integrity: sha512-dytTGoE2oHgbNV9nTzgBEPaqAWvcJNl66VZ0BkJqlvp71IjO8CxdBx/ykCNb47cLnCmCvRZ6ZR0tLkqvZCdVBQ==}
+  terser@5.51.4:
+    resolution: {integrity: sha512-VPi1CkDvCWLGUVIToctNBG+NdHbSXwOPjHJnQ3pdB0XknaldnI76wSkAFOGxV2ZdkzOP5d6gpQ5c58XvDghRvw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -2171,7 +2166,7 @@ snapshots:
       rimraf: 3.0.2
       shady-css-scoped-element: 0.0.2
       systemjs: 6.14.2
-      terser: 4.8.1
+      terser: 4.8.2
       valid-url: 1.0.9
       whatwg-fetch: 3.6.19
       whatwg-url: 7.1.0
@@ -2352,8 +2347,6 @@ snapshots:
       negotiator: 0.6.3
 
   acorn-walk@8.3.2: {}
-
-  acorn@8.11.2: {}
 
   acorn@8.14.0: {}
 
@@ -2784,7 +2777,7 @@ snapshots:
       he: 1.2.0
       param-case: 3.0.4
       relateurl: 0.2.7
-      terser: 4.8.1
+      terser: 4.8.2
 
   human-signals@2.1.0: {}
 
@@ -3081,7 +3074,7 @@ snapshots:
       jest-worker: 26.6.2
       rollup: 4.59.0
       serialize-javascript: 4.0.0
-      terser: 5.26.0
+      terser: 5.51.4
 
   rollup-pluginutils@2.8.2:
     dependencies:
@@ -3135,11 +3128,11 @@ snapshots:
     dependencies:
       randombytes: 2.1.0
 
-  seroval-plugins@1.6.4(seroval@1.7.7):
+  seroval-plugins@1.6.4(seroval@1.8.5):
     dependencies:
-      seroval: 1.7.7
+      seroval: 1.8.5
 
-  seroval@1.7.7: {}
+  seroval@1.8.5: {}
 
   serve-handler@6.1.5:
     dependencies:
@@ -3217,8 +3210,8 @@ snapshots:
   solid-js@1.9.4:
     dependencies:
       csstype: 3.2.3
-      seroval: 1.7.7
-      seroval-plugins: 1.6.4(seroval@1.7.7)
+      seroval: 1.8.5
+      seroval-plugins: 1.6.4(seroval@1.8.5)
 
   source-map-support@0.5.21:
     dependencies:
@@ -3272,17 +3265,17 @@ snapshots:
 
   systemjs@6.14.2: {}
 
-  terser@4.8.1:
+  terser@4.8.2:
     dependencies:
       acorn: 8.18.0
       commander: 2.20.3
       source-map: 0.6.1
       source-map-support: 0.5.21
 
-  terser@5.26.0:
+  terser@5.51.4:
     dependencies:
       '@jridgewell/source-map': 0.3.5
-      acorn: 8.11.2
+      acorn: 8.18.0
       commander: 2.20.3
       source-map-support: 0.5.21
 
